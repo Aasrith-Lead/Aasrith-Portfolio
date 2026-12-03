@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio-3d",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "/Users/aasrith/Desktop/Video Editing/DEMO/portfolio-3d", "--", "--host"],
+      "port": 5173,
+      "url": "http://localhost:5173"
+    }
+  ]
+}
